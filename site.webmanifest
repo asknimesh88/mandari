@@ -1,1 +1,1 @@
-{"name":"මන්දාරි","short_name":"මන්දාරි","icons":[{"src":"/assets/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/assets/icon-512.png","sizes":"512x512","type":"image/png"}],"theme_color":"#fee3e0","background_color":"#fff8f0","display":"standalone"}
+{"name":"මන්දාරි","short_name":"මන්දාරි","icons":[{"src":"assets/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"assets/icon-512.png","sizes":"512x512","type":"image/png"}],"theme_color":"#fee3e0","background_color":"#fff8f0","display":"standalone"}
